@@ -1,4 +1,4 @@
-package com.nuist.test.exc1;
+package com.nuist.test.exc2;
 
 
 import lombok.AllArgsConstructor;
